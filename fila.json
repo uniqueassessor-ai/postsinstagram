@@ -1,17 +1,19 @@
 {
- "horario": "12:00 America/Sao_Paulo",
  "contas": {
   "pt": {
    "conta": "dinheiroavista",
-   "id": "17841455217511726"
+   "id": "17841455217511726",
+   "horario": "12:00 America/Sao_Paulo (12:00 Brasília)"
   },
   "es": {
    "conta": "dinerollegando",
-   "id": "17841452899818583"
+   "id": "17841452899818583",
+   "horario": "13:00 America/Mexico_City (16:00 Brasília)"
   },
   "en": {
    "conta": "moneyitscoming",
-   "id": "17841440230452718"
+   "id": "17841440230452718",
+   "horario": "12:00 America/New_York (14:00 Brasília)"
   }
  },
  "ja_publicados": [
