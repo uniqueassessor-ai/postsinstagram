@@ -1,0 +1,1077 @@
+{
+ "horario": "12:00 America/Sao_Paulo",
+ "contas": {
+  "pt": {
+   "conta": "dinheiroavista",
+   "id": "17841455217511726"
+  },
+  "es": {
+   "conta": "dinerollegando",
+   "id": "17841452899818583"
+  },
+  "en": {
+   "conta": "moneyitscoming",
+   "id": "17841440230452718"
+  }
+ },
+ "ja_publicados": [
+  0
+ ],
+ "fila": [
+  {
+   "data": "2026-12-15",
+   "post": 1,
+   "pasta": "posts/post-01-gastos-invisiveis",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "R$ 15 por dia parece nada. Em 10 anos, são mais de R$ 54 mil. 💸\n\nCafezinho, taxa de entrega, assinatura esquecida... nenhum desses gastos dói sozinho, mas juntos eles comem o seu salário.\n\nArrasta para ver o método de 3 passos para recuperar esse dinheiro ainda este mês.\n\n📌 Salva para não esquecer\n📤 Manda para quem vive dizendo \"não sei para onde vai o meu dinheiro\"\n\n#financaspessoais #educacaofinanceira #dinheiro #economizar #organizacaofinanceira #investimentos",
+    "es": "5 dólares al día no parecen nada. En 10 años, son más de 18 000. 💸\n\nEl cafecito, el delivery, la suscripción olvidada... ningún gasto hormiga duele por sí solo, pero juntos se comen tu sueldo.\n\nDesliza y aprende el método de 3 pasos para recuperar ese dinero este mismo mes.\n\n📌 Guárdalo para no olvidarlo\n📤 Compártelo con quien siempre dice «no sé en qué se me va el dinero»\n\n#finanzaspersonales #educacionfinanciera #gastoshormiga #ahorro #dinero #libertadfinanciera",
+    "en": "$15 a day sounds like nothing. Over 10 years, it's $54,750. 💸\n\nCoffee runs, delivery fees, forgotten subscriptions... no single money leak hurts on its own, but together they eat your paycheck.\n\nSwipe for the 3-step method to win that money back this month.\n\n📌 Save this for later\n📤 Send it to the friend who always says \"I don't know where my money goes\"\n\n#personalfinance #moneytips #budgeting #savingmoney #financialfreedom #frugalliving"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-16",
+   "post": 5,
+   "pasta": "posts/post-05-presentes",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "Parte do que você gasta em presentes de Natal vai direto para o lixo. E um economista provou isso. 🎁\nArrasta para ver os 4 truques para dar presentes que valem cada centavo.\n📌 Salva para usar nas compras · 📤 Manda no grupo da família antes do amigo secreto\n#natal #presentesdenatal #financaspessoais #educacaofinanceira #amigosecreto",
+    "es": "Parte de lo que gastas en regalos de Navidad va directo a la basura. Y un economista lo demostró. 🎁\nDesliza y descubre 4 trucos para dar regalos que valgan cada centavo.\n📌 Guárdalo para tus compras · 📤 Compártelo en el grupo de la familia\n#navidad #regalosdenavidad #finanzaspersonales #educacionfinanciera #ahorro",
+    "en": "Part of what you spend on holiday gifts goes straight in the trash. An economist proved it. 🎁\nSwipe for 4 tricks to give gifts that are worth every penny.\n📌 Save this for your shopping trip · 📤 Send it to the family group chat\n#christmas #holidaygifts #personalfinance #moneytips #secretsanta"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-17",
+   "post": 2,
+   "pasta": "posts/post-02-4-habitos",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "4 hábitos simples que fizeram o meu dinheiro parar de sumir. O último rendeu até um Nobel de Economia. 🧠💰\nArrasta e me conta nos comentários: qual desses você já faz?\n📌 Salva para começar hoje · 📤 Manda para quem precisa ver isso\n#financaspessoais #educacaofinanceira #habitos #dinheiro #organizacaofinanceira",
+    "es": "4 hábitos simples que hicieron que mi dinero dejara de desaparecer. El último hasta ganó un Nobel de Economía. 🧠💰\nDesliza y cuéntame en los comentarios: ¿cuál de estos ya haces?\n📌 Guárdalo para empezar hoy · 📤 Compártelo con quien necesita verlo\n#finanzaspersonales #educacionfinanciera #habitos #ahorro #dinero",
+    "en": "4 simple habits that made my money stop disappearing. The last one literally won a Nobel Prize. 🧠💰\nSwipe and tell me in the comments: which one do you already do?\n📌 Save this to start today · 📤 Send it to someone who needs it\n#personalfinance #moneyhabits #budgeting #savingmoney #financialfreedom"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-18",
+   "post": 3,
+   "pasta": "posts/post-03-regra-dos-72",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "72 ÷ a taxa de juros = em quantos anos o seu dinheiro dobra. Simples assim. 🧮\nO problema? A conta também vale para as dívidas, e o rotativo dobra a sua em poucos meses.\n📌 Salva para fazer a conta depois · 📤 Manda para quem está no rotativo\n#financaspessoais #juroscompostos #educacaofinanceira #investimentos #dividas",
+    "es": "72 ÷ la tasa de interés = en cuántos años se duplica tu dinero. Así de simple. 🧮\n¿El problema? La cuenta también aplica a tus deudas, y la tarjeta puede duplicar la tuya en menos de 2 años.\n📌 Guárdalo para hacer la cuenta después · 📤 Compártelo con quien está endeudado\n#finanzaspersonales #interescompuesto #educacionfinanciera #inversiones #deudas",
+    "en": "72 ÷ your interest rate = how many years it takes your money to double. That's it. 🧮\nThe catch? It works on debt too, and a 24% APR card doubles your balance in about 3 years.\n📌 Save this to run the math later · 📤 Send it to a friend carrying a card balance\n#personalfinance #compoundinterest #investing #debtfree #moneytips"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-19",
+   "post": 6,
+   "pasta": "posts/post-06-caixinha-natal-2027",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "E se o Natal de 2027 já estivesse pago antes de dezembro? 🎄\nUma conta simples, uma caixinha com nome e uma transferência automática. Arrasta para ver o passo a passo.\n📌 Salva para criar a caixinha em janeiro · 📤 Manda para quem sempre parcela o Natal\n#natal #caixinha #financaspessoais #planejamentofinanceiro #investimentos",
+    "es": "¿Y si la Navidad 2027 ya estuviera pagada antes de diciembre? 🎄\nUna cuenta simple, un apartado con nombre y una transferencia automática. Desliza para ver el paso a paso.\n📌 Guárdalo para empezar en enero · 📤 Compártelo con quien siempre paga la Navidad a cuotas\n#navidad #ahorro #finanzaspersonales #fondodeahorro #educacionfinanciera",
+    "en": "What if Christmas 2027 was already paid for before December? 🎄\nOne simple calculation, one named savings bucket, one automatic transfer. Swipe for the step-by-step.\n📌 Save this to set it up in January · 📤 Send it to the friend who always puts Christmas on a card\n#christmas #sinkingfund #personalfinance #savingmoney #budgeting"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-20",
+   "post": 4,
+   "pasta": "posts/post-04-inflacao-estilo-de-vida",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "Comecei a ganhar mais e continuei sem dinheiro. Tem nome científico, e quase todo mundo cai. 😬\nArrasta para ver os sinais e a regra dos 50% que quebra esse ciclo.\n📌 Salva para o seu próximo aumento · 📤 Manda para quem acabou de ser promovido\n#financaspessoais #educacaofinanceira #salario #investimentos #dinheiro",
+    "es": "Empecé a ganar más y seguí sin dinero. Tiene nombre científico, y casi todos caemos. 😬\nDesliza para ver las señales y la regla del 50 % que rompe el ciclo.\n📌 Guárdalo para tu próximo aumento · 📤 Compártelo con quien acaba de ser ascendido\n#finanzaspersonales #educacionfinanciera #sueldo #ahorro #dinero",
+    "en": "I started making more money and was still broke. It has a scientific name, and almost everyone falls for it. 😬\nSwipe for the warning signs and the 50% rule that breaks the cycle.\n📌 Save this for your next raise · 📤 Send it to a friend who just got promoted\n#personalfinance #lifestylecreep #moneytips #savingmoney #financialfreedom"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-21",
+   "post": 8,
+   "pasta": "posts/post-08-livros-parte-1",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "3 livros que mudaram como eu lido com dinheiro, e a lição que cada um me deixou. 📚\nPai Rico, Pai Pobre · O Homem Mais Rico da Babilônia · O Milionário Mora ao Lado\nNa parte 2: o livro que Warren Buffett chama de o melhor já escrito. Segue para não perder.\n📌 Salva a sua lista de leitura · 📤 Manda para quem quer começar a ler sobre dinheiro\n#livrosdefinancas #pairicopaipobre #educacaofinanceira #financaspessoais #leitura",
+    "es": "3 libros que cambiaron mi forma de manejar el dinero, y la lección que me dejó cada uno. 📚\nPadre rico, padre pobre · El hombre más rico de Babilonia · El millonario de al lado\nEn la parte 2: el libro que Warren Buffett llama el mejor jamás escrito. Síguenos para no perdértela.\n📌 Guarda tu lista de lectura · 📤 Compártelo con quien quiere empezar a leer sobre dinero\n#librosdefinanzas #padrericopadrepobre #educacionfinanciera #finanzaspersonales #lectura",
+    "en": "3 books that changed the way I handle money, and the one lesson each one taught me. 📚\nRich Dad Poor Dad · The Richest Man in Babylon · The Millionaire Next Door\nPart 2: the book Warren Buffett calls the best ever written. Follow so you don't miss it.\n📌 Save your reading list · 📤 Send it to someone who wants to start reading about money\n#moneybooks #richdadpoordad #personalfinance #financialliteracy #booktok"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-22",
+   "post": 7,
+   "pasta": "posts/post-07-janeiro-sem-dividas",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "Janeiro é o mês mais caro do ano. E você começa a pagá-lo agora, no Natal. 🎆\nIPVA, IPTU, material escolar e a fatura das festas chegam juntos. Arrasta para ver o plano de 3 passos.\n📌 Salva para fazer a lista hoje · 📤 Manda para quem já está gastando o 13º\n#13salario #janeiro #financaspessoais #ipva #educacaofinanceira",
+    "es": "La cuesta de enero empieza a pagarse ahora, en diciembre. 🎆\nÚtiles, pagos anuales y el estado de cuenta de las fiestas llegan juntos. Desliza para ver el plan de 3 pasos.\n📌 Guárdalo para hacer tu lista hoy · 📤 Compártelo con quien ya se está gastando el aguinaldo\n#cuestadeenero #aguinaldo #finanzaspersonales #ahorro #educacionfinanciera",
+    "en": "Your January credit card bill is being written right now. 🎆\nHoliday statements, \"pay in 4\" installments and annual renewals all land together. Swipe for the 3-step plan.\n📌 Save this and make your list today · 📤 Send it to the friend who just hit \"pay in 4\" again\n#holidaydebt #buynowpaylater #personalfinance #debtfree #newyearnewme"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-23",
+   "post": 9,
+   "pasta": "posts/post-09-livros-parte-2",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "O livro que Warren Buffett chama de o melhor já escrito sobre investimentos, e mais um que explica por que gente inteligente perde dinheiro. 📚\nO Investidor Inteligente · A Psicologia Financeira\nNo final: as 6 lições da série inteira num slide só. Qual desses 5 você já leu?\n📌 Salva a lista completa · 📤 Manda para quem vive pedindo indicação de livro\n#livrosdefinancas #investidorinteligente #psicologiafinanceira #investimentos #educacaofinanceira",
+    "es": "El libro que Warren Buffett llama el mejor jamás escrito sobre inversiones, y otro que explica por qué gente inteligente pierde dinero. 📚\nEl inversor inteligente · La psicología del dinero\nAl final: las 6 lecciones de la serie en un solo slide. ¿Cuál de estos 5 ya leíste?\n📌 Guarda la lista completa · 📤 Compártelo con quien siempre pide recomendaciones\n#librosdefinanzas #inversorinteligente #psicologiadeldinero #inversiones #educacionfinanciera",
+    "en": "The book Warren Buffett calls the best ever written about investing, plus one that explains why smart people lose money. 📚\nThe Intelligent Investor · The Psychology of Money\nAt the end: all 6 lessons from the series on one slide. Which of these 5 have you read?\n📌 Save the full list · 📤 Send it to the friend who always asks for book recs\n#moneybooks #theintelligentinvestor #psychologyofmoney #investing #personalfinance"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-24",
+   "post": 10,
+   "pasta": "posts/post-10-ganhar-mais-no-trabalho",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg",
+     "slide-9.jpg",
+     "slide-10.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg",
+     "slide-9.jpg",
+     "slide-10.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg",
+     "slide-9.jpg",
+     "slide-10.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "No trabalho, quem ganha mais nem sempre é o mais competente. 💼\n6 atitudes que fazem você ser lembrado na hora da promoção, com lições de \"Como Fazer Amigos e Influenciar Pessoas\", e como transformar tudo isso em aumento.\n📌 Salva para reler antes da próxima reunião · 📤 Manda para quem merece uma promoção\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n#carreira #desenvolvimentopessoal #aumentodesalario #dalecarnegie #financaspessoais",
+    "es": "En el trabajo, quien gana más no siempre es el más capaz. 💼\n6 actitudes para que te recuerden a la hora del ascenso, con lecciones de \"Cómo ganar amigos e influir sobre las personas\", y cómo convertirlas en un aumento.\n📌 Guárdalo para tu próxima reunión · 📤 Compártelo con quien merece un ascenso\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n#carrera #desarrollopersonal #aumentodesueldo #dalecarnegie #finanzaspersonales",
+    "en": "At work, the highest earner isn't always the most skilled. 💼\n6 habits that get you remembered at promotion time, with lessons from \"How to Win Friends and Influence People\", plus how to turn them into a raise.\n📌 Save this for your next meeting · 📤 Send it to someone who deserves a promotion\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n#careergrowth #personaldevelopment #getaraise #dalecarnegie #personalfinance"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-25",
+   "post": 11,
+   "pasta": "posts/post-11-warren-buffett",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "Ele comprou a primeira ação aos 11 anos e errou feio. Os acertos, os erros (um deles de US$ 200 bilhões) e os hábitos de Warren Buffett. 📈\n📌 Salva para o próximo susto da bolsa · 📤 Manda para quem quer começar a investir\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n#warrenbuffett #investimentos #educacaofinanceira #bolsadevalores #financaspessoais",
+    "es": "Compró su primera acción a los 11 años y se equivocó. Los aciertos, los errores (uno de 200 000 millones de dólares) y los hábitos de Warren Buffett. 📈\n📌 Guárdalo para el próximo susto del mercado · 📤 Compártelo con quien quiere empezar a invertir\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n#warrenbuffett #inversiones #educacionfinanciera #bolsadevalores #finanzaspersonales",
+    "en": "He bought his first stock at 11 and blew it. The wins, the mistakes (one cost him about $200 billion) and the habits of Warren Buffett. 📈\n📌 Save this for the next market scare · 📤 Send it to someone who wants to start investing\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n#warrenbuffett #investing #stockmarket #personalfinance #moneylessons"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-26",
+   "post": 12,
+   "pasta": "posts/post-12-jeff-bezos",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "Os pais de Jeff Bezos colocaram US$ 245 mil numa ideia que mal entendiam. Acertos gigantes, erros caros e 3 lições para o seu dinheiro. 🚀\n📌 Salva para a sua próxima grande decisão · 📤 Manda para quem tem medo de começar\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n#jeffbezos #amazon #empreendedorismo #desenvolvimentopessoal #financaspessoais",
+    "es": "Los padres de Jeff Bezos pusieron 245 000 dólares en una idea que apenas entendían. Aciertos gigantes, errores caros y 3 lecciones para tu dinero. 🚀\n📌 Guárdalo para tu próxima gran decisión · 📤 Compártelo con quien tiene miedo de empezar\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n#jeffbezos #amazon #emprendimiento #desarrollopersonal #finanzaspersonales",
+    "en": "Jeff Bezos's parents put $245,000 into an idea they barely understood. Massive wins, expensive mistakes and 3 lessons for your money. 🚀\n📌 Save this for your next big decision · 📤 Send it to someone who's scared to start\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n#jeffbezos #amazon #entrepreneurship #personalgrowth #personalfinance"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-27",
+   "post": 13,
+   "pasta": "posts/post-13-luiz-barsi",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "Cresceu num cortiço em São Paulo e virou o maior investidor pessoa física da bolsa brasileira. A estratégia, os acertos, os erros e a carteira de aposentadoria do Rei dos Dividendos. 👑\n📌 Salva para montar a sua carteira · 📤 Manda para quem acha que bolsa é cassino\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n#luizbarsi #dividendos #investimentos #bolsadevalores #educacaofinanceira",
+    "es": "Creció en un conventillo de São Paulo y se volvió el Buffett brasileño. La estrategia, los aciertos, los errores y la cartera de jubilación del Rey de los Dividendos. 👑\n📌 Guárdalo para armar tu cartera · 📤 Compártelo con quien cree que la bolsa es un casino\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n#luizbarsi #dividendos #inversiones #ingresopasivo #educacionfinanciera",
+    "en": "He grew up in a São Paulo tenement and became Brazil's Warren Buffett. The strategy, wins, mistakes and retirement portfolio of the Dividend King. 👑\n📌 Save this to build your portfolio · 📤 Send it to someone who thinks the stock market is a casino\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n#dividendinvesting #passiveincome #investing #stockmarket #personalfinance"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-28",
+   "post": 21,
+   "pasta": "posts/post-21-retrospectiva-financeira",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "Todo mundo postou a retrospectiva do ano. Cadê a do seu dinheiro? 🎧 5 perguntas para fechar 2026.\n\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n\n#retrospectiva2026 #financaspessoais #organizacaofinanceira #anonovo #educacaofinanceira",
+    "es": "Todos publicaron su resumen del año. ¿Y el de tu dinero? 🎧 5 preguntas para cerrar 2026.\n\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n\n#resumen2026 #finanzaspersonales #ahorro #añonuevo #educacionfinanciera",
+    "en": "Everyone posted their Wrapped. Where's your money's? 🎧 5 questions to close out 2026.\n\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n\n#moneywrapped #wrapped2026 #personalfinance #budgeting #newyear"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-29",
+   "post": 17,
+   "pasta": "posts/post-17-guarda-roupa",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "O seu dinheiro é um guarda-roupa: reserva é guarda-chuva, investimento básico é camiseta branca, ação é tênis de corrida. 👔 Qual peça está faltando no seu?\n📌 Salva para montar o seu · 📤 Manda para quem só investe na moda do momento\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n#financaspessoais #investimentos #educacaofinanceira #reservadeemergencia #moda",
+    "es": "Tu dinero es un clóset: el fondo de emergencia es el paraguas, la inversión básica es la camiseta blanca, las acciones son las zapatillas. 👔 ¿Qué prenda te falta?\n📌 Guárdalo para armar el tuyo · 📤 Compártelo con quien solo invierte en lo que está de moda\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n#finanzaspersonales #inversiones #educacionfinanciera #fondodeemergencia #moda",
+    "en": "Your money is a closet: your emergency fund is the umbrella, index funds are the white tee, stocks are your running shoes. 👔 Which piece are you missing?\n📌 Save this to build yours · 📤 Send it to someone who only invests in what's trending\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n#personalfinance #investing #indexfunds #emergencyfund #capsulewardrobe"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-30",
+   "post": 18,
+   "pasta": "posts/post-18-financas-no-prato",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "Se o seu dinheiro fosse comida, você estaria comendo só sobremesa? 🍽️ Fast food, fermento, dieta milagrosa e o prato 50/30/20 do seu salário.\n📌 Salva para montar o seu prato · 📤 Manda para quem vive de \"fast food\" financeiro\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n#financaspessoais #regra503020 #orcamento #educacaofinanceira #dinheiro",
+    "es": "Si tu dinero fuera comida, ¿estarías comiendo solo postre? 🍽️ Comida rápida, levadura, dietas milagro y el plato 50/30/20 de tu sueldo.\n📌 Guárdalo para armar tu plato · 📤 Compártelo con quien vive de «comida rápida» financiera\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n#finanzaspersonales #regla503020 #presupuesto #educacionfinanciera #ahorro",
+    "en": "If your money were food, would you be eating only dessert? 🍽️ Fast food, yeast, crash diets and the 50/30/20 plate for your paycheck.\n📌 Save this to build your plate · 📤 Send it to someone living on financial fast food\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n#personalfinance #503020rule #budgeting #moneytips #savingmoney"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2026-12-31",
+   "post": 14,
+   "pasta": "posts/post-14-metas-2027",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "Em janeiro, quase todo mundo começa. Em fevereiro, quase todo mundo desiste. Em 2027, use o modelo de meta que pode dobrar as suas chances. 🌱 Escreve a sua nos comentários!\n📌 Salva para preencher no dia 1º · 📤 Manda para quem vai começar 2027 com você\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n#metas2027 #desenvolvimentopessoal #habitos #anonovo #financaspessoais",
+    "es": "En enero, casi todos empiezan. En febrero, casi todos abandonan. En 2027, usa el modelo de meta que puede duplicar tus probabilidades. 🌱 ¡Escribe la tuya en los comentarios!\n📌 Guárdalo para el día 1 · 📤 Compártelo con quien va a empezar 2027 contigo\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n#metas2027 #desarrollopersonal #habitos #añonuevo #finanzaspersonales",
+    "en": "In January, almost everyone starts. By February, almost everyone quits. This year, use the goal template that can double your odds. 🌱 Drop yours in the comments!\n📌 Save this for January 1 · 📤 Send it to someone starting 2027 with you\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n#2027goals #newyearsresolution #personalgrowth #habits #personalfinance"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2027-01-01",
+   "post": 16,
+   "pasta": "posts/post-16-1-porcento-5-areas",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "Melhore 1% por dia em 2027 e termine o ano 37 vezes melhor. Um micro-hábito para cada área da vida: saúde, mente, relações, carreira e dinheiro. ☀️\n📌 Salva para rever todo mês · 📤 Manda para quem você quer ver crescer em 2027\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n#desenvolvimentopessoal #habitosatomicos #2027 #autodesenvolvimento #financaspessoais",
+    "es": "Mejora 1 % cada día en 2027 y termina el año 37 veces mejor. Un microhábito para cada área de tu vida: salud, mente, relaciones, carrera y dinero. ☀️\n📌 Guárdalo para revisarlo cada mes · 📤 Compártelo con quien quieres ver crecer en 2027\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n#desarrollopersonal #habitosatomicos #2027 #crecimientopersonal #finanzaspersonales",
+    "en": "Get 1% better every day in 2027 and end the year 37 times better. One micro-habit for every area of life: health, mind, relationships, career and money. ☀️\n📌 Save this to review monthly · 📤 Send it to someone you want to see grow in 2027\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n#personalgrowth #atomichabits #2027goals #selfimprovement #personalfinance"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2027-01-02",
+   "post": 15,
+   "pasta": "posts/post-15-checklist-financeiro-janeiro",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "7 coisas para fazer com o seu dinheiro antes de 31 de janeiro. Leva um fim de semana e muda o ano inteiro. ✅\n📌 Salva e marca um por um · 📤 Manda para quem quer começar 2027 organizado\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n#financaspessoais #organizacaofinanceira #2027 #reservadeemergencia #educacaofinanceira",
+    "es": "7 cosas que hacer con tu dinero antes del 31 de enero. Te toma un fin de semana y cambia todo el año. ✅\n📌 Guárdalo y márcalos uno por uno · 📤 Compártelo con quien quiere empezar 2027 en orden\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n#finanzaspersonales #ahorro #2027 #fondodeemergencia #educacionfinanciera",
+    "en": "7 money moves to make before January 31. It takes one weekend and changes the whole year. ✅\n📌 Save this and check them off · 📤 Send it to someone starting 2027 organized\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n#personalfinance #moneygoals #2027 #emergencyfund #budgeting"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2027-01-03",
+   "post": 20,
+   "pasta": "posts/post-20-no-buy",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "O desafio que está viralizando para 2027: um ano sem comprar. 🛍️ Mas dá para começar com a versão leve de 30 dias. Topa?\n\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n\n#nobuy2027 #desafio #financaspessoais #economizar #educacaofinanceira",
+    "es": "El reto viral para 2027: un año sin comprar. 🛍️ Pero puedes empezar con la versión ligera de 30 días. ¿Te animas?\n\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n\n#nobuy2027 #reto #finanzaspersonales #ahorro #educacionfinanciera",
+    "en": "The challenge going viral for 2027: a year of buying nothing. 🛍️ Start with the 30-day lite version. You in?\n\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n\n#nobuy2027 #nobuychallenge #personalfinance #savingmoney #underconsumptioncore"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2027-01-04",
+   "post": 19,
+   "pasta": "posts/post-19-plantar-arvore",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "\"Alguém está sentado na sombra hoje porque alguém plantou uma árvore há muito tempo.\" (Warren Buffett) 🌳 Semente, rega, pragas, colheita, e quanto custa começar 10 anos depois.\n📌 Salva para lembrar de regar · 📤 Manda para quem acha que ainda é cedo para começar\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n#juroscompostos #investimentos #warrenbuffett #educacaofinanceira #longoprazo",
+    "es": "«Alguien está sentado a la sombra hoy porque alguien plantó un árbol hace mucho tiempo» (Warren Buffett). 🌳 Semilla, riego, plagas, cosecha, y cuánto cuesta empezar 10 años después.\n📌 Guárdalo para acordarte de regar · 📤 Compártelo con quien cree que todavía es temprano\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n#interescompuesto #inversiones #warrenbuffett #educacionfinanciera #largoplazo",
+    "en": "\"Someone's sitting in the shade today because someone planted a tree a long time ago.\" (Warren Buffett) 🌳 Seeds, watering, pests, harvest, and what it costs to start 10 years later.\n📌 Save this as your watering reminder · 📤 Send it to someone who thinks it's too early\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n#compoundinterest #investing #warrenbuffett #longterminvesting #personalfinance"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2027-01-05",
+   "post": 22,
+   "pasta": "posts/post-22-loud-budgeting",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "\"Não cabe no meu orçamento\" é a frase que mais vai te fazer economizar em 2027. 📣 3 frases prontas para usar sem climão.\n\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n\n#loudbudgeting #financaspessoais #economizar #orcamento #educacaofinanceira",
+    "es": "«No me alcanza el presupuesto»: la frase que más te hará ahorrar en 2027. 📣 3 frases listas para usar sin incomodar.\n\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n\n#loudbudgeting #finanzaspersonales #ahorro #presupuesto #educacionfinanciera",
+    "en": "\"That's not in my budget\" is the phrase that'll save you the most in 2027. 📣 3 ready-made lines, zero awkwardness.\n\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n\n#loudbudgeting #personalfinance #budgeting #savingmoney #moneytips"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2027-01-06",
+   "post": 23,
+   "pasta": "posts/post-23-parou-de-me-impressionar",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "Coisas que pararam de me impressionar depois que eu entendi de dinheiro. 🙄 Completa a lista nos comentários!\n\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n\n#financaspessoais #riqueza #mentalidade #educacaofinanceira #dinheiro",
+    "es": "Cosas que dejaron de impresionarme cuando entendí de dinero. 🙄 ¡Completa la lista en los comentarios!\n\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n\n#finanzaspersonales #riqueza #mentalidad #educacionfinanciera #dinero",
+    "en": "Things that stopped impressing me once I understood money. 🙄 Add yours in the comments!\n\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n\n#personalfinance #quietwealth #moneymindset #frugalliving #wealth"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2027-01-07",
+   "post": 24,
+   "pasta": "posts/post-24-monk-mode",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "30 dias de monk mode: menos distração, mais foco e mais dinheiro sobrando. 🧘 Plano semana a semana no carrossel.\n\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n\n#monkmode #desenvolvimentopessoal #foco #disciplina #financaspessoais",
+    "es": "30 días de monk mode: menos distracción, más enfoque y más dinero que sobra. 🧘 Plan semana a semana en el carrusel.\n\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n\n#monkmode #desarrollopersonal #enfoque #disciplina #finanzaspersonales",
+    "en": "30 days of monk mode: less distraction, more focus, more money left over. 🧘 Week-by-week plan inside.\n\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n\n#monkmode #selfimprovement #deepwork #discipline #personalfinance"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2027-01-08",
+   "post": 25,
+   "pasta": "posts/post-25-corrida-dos-ratos",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg",
+     "slide-7.jpg",
+     "slide-8.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "Trabalhar, pagar o aluguel, repetir. 🐀 No Rio ou em Lisboa, a roda gira rápido. Os 5 passos para sair da corrida dos ratos e descobrir o seu número da liberdade.\n📌 Salva para calcular o seu número · 📤 Manda para quem trabalha só para pagar o aluguel\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n#corridadosratos #pairicopaipobre #liberdadefinanceira #custodevida #financaspessoais",
+    "es": "Trabajar, pagar la renta, repetir. 🐀 En Madrid o en Ciudad de México, la rueda gira rápido. Los 5 pasos para salir de la carrera de la rata y descubrir tu número de libertad.\n📌 Guárdalo para calcular tu número · 📤 Compártelo con quien trabaja solo para pagar la renta\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n#carreradelarata #padrericopadrepobre #libertadfinanciera #costodevida #finanzaspersonales",
+    "en": "Work, pay rent, repeat. 🐀 In New York or London, the wheel spins fast. 5 steps to escape the rat race and find your freedom number.\n📌 Save this to calculate your number · 📤 Send it to someone working just to pay rent\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n#ratrace #richdadpoordad #financialfreedom #costofliving #personalfinance"
+   },
+   "publicado": {}
+  },
+  {
+   "data": "2027-01-09",
+   "post": 26,
+   "pasta": "posts/post-26-vieses-do-cerebro",
+   "slides": {
+    "pt": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "es": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ],
+    "en": [
+     "slide-1.jpg",
+     "slide-2.jpg",
+     "slide-3.jpg",
+     "slide-4.jpg",
+     "slide-5.jpg",
+     "slide-6.jpg"
+    ]
+   },
+   "legendas": {
+    "pt": "8 truques que o seu cérebro usa para te fazer perder dinheiro, com os estudos por trás de cada um e o antídoto. 🧠 Qual deles já te pegou?\n📌 Salva, porque é denso · 📤 Manda para quem jura que é racional com dinheiro\nQuer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavista.\n#financascomportamentais #vieses #psicologiafinanceira #investimentos #educacaofinanceira",
+    "es": "8 trucos que tu cerebro usa para hacerte perder dinero, con los estudios detrás de cada uno y su antídoto. 🧠 ¿Cuál ya te atrapó?\n📌 Guárdalo, porque es denso · 📤 Compártelo con quien jura que es racional con el dinero\n¿Quieres aprender más sobre finanzas y desarrollo personal? Sigue a @dinerollegando.\n#finanzasconductuales #sesgos #psicologiadeldinero #inversiones #educacionfinanciera",
+    "en": "8 tricks your brain plays to make you lose money, with the research behind each one and the fix. 🧠 Which one has gotten you?\n📌 Save this, it's dense · 📤 Send it to someone who swears they're rational with money\nWant to learn more about money and personal growth? Follow @moneyitscoming.\n#behavioralfinance #cognitivebias #psychologyofmoney #investing #personalfinance"
+   },
+   "publicado": {}
+  }
+ ]
+}
