@@ -1,9 +1,11 @@
 # Post 29: dois amigos, o mesmo aumento (estilo tweet)
 
 ## PT (@dinheiroavista)
-Mesmo emprego. Mesmo salário. 10 anos depois, um tinha R$ 0 e o outro mais de R$ 100 mil. 🧵
+Aumento de salário é a armadilha mais bonita que existe. 🪤
 
-A diferença não foi sorte nem salário. Foi o que cada um fez quando recebeu aumento. Arrasta e lê a história até o fim.
+Lucas e Rafael ganharam os mesmos aumentos. Dez anos depois, um tinha parcelas e o outro tinha mais de R$ 100 mil. A diferença foi o que cada um fez no dia em que o salário subiu.
+
+(Exemplo ilustrativo: aportes que subiram aos poucos até a média de R$ 600 por mês, rendendo 0,8% ao mês.)
 
 E você, hoje é mais Lucas ou mais Rafael? Comenta aí 👇
 
@@ -15,9 +17,11 @@ Quer aprender mais sobre finanças e desenvolvimento pessoal? Siga @dinheiroavis
 #financaspessoais #educacaofinanceira #dinheiro #investimentos #organizacaofinanceira #desenvolvimentopessoal
 
 ## ES (@dinerollegando)
-Mismo trabajo. Mismo sueldo. 10 años después, uno tenía 0 y el otro más de 3 años de sueldo ahorrados. 🧵
+Un aumento de sueldo es la trampa más bonita que existe. 🪤
 
-La diferencia no fue la suerte ni el sueldo. Fue lo que cada uno hizo cuando le subieron el sueldo. Desliza y lee la historia hasta el final.
+Diego y Andrés recibieron los mismos aumentos. Diez años después, uno tenía cuotas y el otro, más de 3 años de sueldo ahorrados. La diferencia fue lo que cada uno hizo el día que le subieron el sueldo.
+
+(Ejemplo ilustrativo: aportes que subieron poco a poco hasta un promedio del 20 % del sueldo, al 0,8 % mensual.)
 
 Y tú, ¿eres más Diego o más Andrés? Cuéntame en los comentarios 👇
 
@@ -29,9 +33,11 @@ Y tú, ¿eres más Diego o más Andrés? Cuéntame en los comentarios 👇
 #finanzaspersonales #educacionfinanciera #ahorro #dinero #libertadfinanciera #desarrollopersonal
 
 ## EN (@moneyitscoming)
-Same job. Same paycheck. 10 years later, one had $0 and the other had over $100,000. 🧵
+A raise is the prettiest trap there is. 🪤
 
-It wasn't luck, and it wasn't income. It was what each one did when they got a raise. Swipe and read the story to the end.
+Jake and Ryan got the same raises. 10 years later, one had payments and the other had over $100,000. The difference was what each did the day his pay went up.
+
+(Illustrative example: contributions growing to an average of $800/month at a 7% annual return.)
 
 So which one are you, Jake or Ryan? Tell me below 👇
 
